@@ -1,0 +1,87 @@
+
+body{
+ background-image: url(beauty.jpg);
+ background-size: cover;
+
+}
+
+p{
+    color: black;
+    font-family: "consolas", sans-serif;
+    
+}
+
+h1{
+   text-shadow: 5px 5px 5px blueviolet;
+   color: blueviolet;
+   
+   
+  }  
+ 
+
+a{
+  color: blueviolet;
+  
+}
+
+a:hover{
+  color:aqua;
+}
+
+
+
+h1{
+position: relative;
+left: 500px;
+font-size: 50px;
+}
+
+
+form{
+  position:relative;
+  left: 400px;
+}
+a{
+margin-right: 50px;
+position: relative;
+left: 450px;
+font-size: 20px;
+}
+
+.popup-login {
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background: rgba(0, 0, 0, 0.6);
+   
+   justify-content: center;
+   align-items: center;
+   z-index: 999;
+   }
+
+.popup-login form{
+background-color: silver;
+padding: 20px;
+border-radius: 10px;
+width: 350px;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+display: flex;
+flex-direction: column;
+align-items: center;
+position: relative;
+top: 230px;
+
+}
+.popup-box input{
+   width: 50%;
+   padding: 10px;
+   margin: 10px 0;
+   border: 1px solid gray;
+   border-radius: 5px;
+
+
+}
+
+

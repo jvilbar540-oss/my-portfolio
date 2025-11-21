@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <a href="index.html">home </a>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>Order Form</title>
+       <link rel="stylesheet" href= "order.css">
+       
+       
+
+
+
+
+
+    </head>
+    <body>
+      
+         <div class="order-container">
+            <h2>Place Your Order</h2>
+            <form id="orderForm" onsubmit = "submitOrder(event)" autocomplete="off">
+
+                <label>Full Name:</label>
+                <input type="text" id="name" required autocomplete="off">
+
+                <label>Contact Number:</label>
+                <input type="text" id="contact" required autocomplete="off">
+
+                <label>Address:</label>
+                <textarea id="address" required autocomplete="off"></textarea>
+
+                <Label>Product Name:</Label>
+                <input type="text" id="product" required autocomplete="off">
+
+                <label>Quantity:</label>
+                <input type="text" id = "quantity" min="1" required autocomplete="off">
+
+                <label>Payment Method:</label>
+                <select id="payment" required autocomplete="off">
+
+                    <option value="COD">Cash on Delivery (COD)</option>
+                    <option value="Gcash"></option>
+                    <option value="Banktransfer"> Bank Transfer</option>
+                </select>
+
+                  <button type="submit" id="submitBtn">Submit Order</button>
+
+                  
+
+
+            </form>
+         </div>
+
+         <label for="transactionNumber">Transaction #:</label>
+         <input type="text" id="transactionNumber" placeholder="Auto-generated" readonly>
+
+
+        <div id="orderSummary" class="hidden">
+                  <h2>Order Summary</h2>
+                  
+                  <p><strong>Name:</strong><span id="summaryName"></span></p>
+                  <p><strong>Contact:</strong><span id="summaryContact"></span></p>
+                  <p><strong>Address:</strong><span id="summaryAddress"></span></p>
+                  <p><strong>Product:</strong><span id="summaryProduct"></span></p>
+                  <p><strong>Quantity:</strong><span id="summaryQuantity"></span></p>
+                  <p><strong>Payment Method:</strong><span id="summaryPayment"></span></p>
+                  <p><strong>Notes:</strong><span id="summaryNotes"></span></p>
+
+                  <button onclick="printOrder()">Print Receipt</button>
+
+
+        </div>
+
+                <script src="order.js"></script>
+
+
+
+
+
+    </body>
+</html>
